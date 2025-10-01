@@ -1,0 +1,26 @@
+$gradient : linear-gradient(45deg, #ff3366, #ff6b6b, #4834d4, #686de0);
+$glass-bg :  rgb(255, 255, 255);
+$border : 1px solid rgb(0, 0, 0);
+$shadow : 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+$tshadow : 0 16px 64px 0 rgba(31, 38, 135, 0.37);
+$black : #000000 ;
+$gradient2 :  linear-gradient(203deg,rgba(103, 188, 201, 1) 12%, rgba(209, 110, 110, 1) 45%, rgba(94, 204, 96, 1) 74%, rgba(201, 83, 237, 1) 97%);
+$gradient3 : linear-gradient(203deg,rgba(42, 155, 53, 1) 11%, rgba(78, 143, 134, 1) 28%, rgba(87, 117, 199, 1) 47%, rgba(103, 201, 128, 1) 59%, rgba(110, 128, 209, 1) 72%, rgba(204, 191, 94, 1) 82%, rgba(237, 83, 116, 1) 95%);
+$ttshadow : 0 0 8px rgba(255, 255, 255, 0.3);
+$gra : #c7c0ac ;
+$gra2 : #a38230 ;
+$car : #394494 ; 
+$car2 : #852222;
+$foot : #533B4D ;
+$gradient4 : linear-gradient(90deg,rgba(103, 188, 201, 1) 0%, rgba(141, 160, 169, 1) 20%, rgba(209, 110, 110, 1) 40%, rgba(156, 153, 104, 1) 60%, rgba(94, 204, 96, 1) 80%, rgba(146, 145, 164, 1) 100%);
+$font :  "Playwrite DK Loopet", cursive;
+$ski : rgb(30, 255, 0);
+$mcard : #FF9B45;
+$mcar : 1px solid #39e30e ;
+$mca : #39e30e ;
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+$borderr : px solid rgb(0, 0, 0);

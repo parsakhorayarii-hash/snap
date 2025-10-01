@@ -1,0 +1,168 @@
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+h1 {
+  margin-left: 45%;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  background: linear-gradient(45deg, #ff3366, #ff6b6b, #4834d4, #686de0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 300%;
+  letter-spacing: 1px;
+  animation: gradient 6s linear infinite;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 70px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  margin-top: 70px;
+  height: 340px;
+  width: 300px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.card .button {
+  width: 100px;
+  margin-left: 32%;
+  color: #c7c0ac;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  padding: 10px;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  background-color: rgb(255, 255, 255);
+  border: 0px;
+  cursor: pointer;
+}
+.card .button:hover {
+  color: #a38230;
+  text-shadow: 0 16px 64px 0 rgba(31, 38, 135, 0.37);
+}
+.card .button::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(45deg, #ff3366, #ff6b6b, #4834d4, #686de0);
+  background-size: 300%;
+  transition: 0.3s ease;
+}
+.card .button::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  right: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(45deg, #ff3366, #ff6b6b, #4834d4, #686de0);
+  background-size: 300%;
+  transition: 0.3s ease;
+}
+.card .button:hover::before,
+.card .button:hover::after {
+  width: 100%;
+  animation: gradient 8s linear infinite;
+}
+.card .card-header p {
+  display: flex;
+  justify-content: center;
+}
+.card .card-header #img1 {
+  height: 150px;
+  width: 300px;
+  background-image: url(./img/download.jfif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-y: -20px;
+}
+.card .card-header #img2 {
+  height: 150px;
+  width: 300px;
+  background-image: url(./img/download\ \(4\).jfif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-y: -25px;
+}
+.card .card-header #img3 {
+  height: 150px;
+  width: 300px;
+  background-image: url(./img/download\ \(2\).jfif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-y: -15px;
+}
+.card .card-header #img4 {
+  height: 150px;
+  width: 300px;
+  background-image: url(./img/download\ \(3\).jfif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-y: -15px;
+}
+
+.card:hover {
+  box-shadow: 0 16px 64px 0 rgba(31, 38, 135, 0.37);
+  transition: ease 0.5s;
+}
+
+.card:not(:hover) {
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  transition: ease 0.5s;
+}
+
+.cart {
+  margin-left: 0.5%;
+  margin-top: 5%;
+  border: 1px solid rgb(0, 0, 0);
+  height: 135px;
+  width: auto;
+  border-radius: 10px;
+}
+
+.orders {
+  height: 150px;
+}
+
+#submit {
+  margin-top: 2%;
+  margin-left: 0.5%;
+  height: 40px;
+  width: 60px;
+  background-color: rgb(255, 255, 255);
+  color: #39e30e;
+  border: 1px solid #39e30e;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.psubmit {
+  margin-left: 7%;
+  margin-top: -2%;
+}
+
+.pForm {
+  margin-left: 44.5%;
+}/*# sourceMappingURL=index.css.map */

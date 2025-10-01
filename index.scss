@@ -1,0 +1,162 @@
+@import './var';
+
+h1 {
+    margin-left: 45%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    background: $gradient ;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 300%;
+    letter-spacing: 1px;
+    animation: gradient 6s linear infinite;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    margin-top: 70px;
+    height: 340px;
+    width: 300px;
+    box-shadow: $shadow ;
+    border-radius: 10px;
+    overflow: hidden;
+
+    .button {
+    width: 100px;
+    margin-left: 32%;
+    color: $gra;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    padding: 10px ;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    background-color: $glass-bg;
+    border: 0px;
+    cursor: pointer;
+}
+.button:hover{
+    color: $gra2;
+    text-shadow: $tshadow;
+}
+.button::before {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: $gradient;
+    background-size: 300%;
+    transition: 0.3s ease;
+}
+
+.button::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    right: 0;
+    width: 0;
+    height: 2px;
+    background: $gradient;
+    background-size: 300%;
+    transition: 0.3s ease;
+}
+.button:hover::before,
+.button:hover::after {
+    width: 100%;
+    animation: gradient 8s linear infinite;
+}
+
+    .card-header {
+        p{
+            display: flex;
+            justify-content: center;
+        }
+        #img1 {
+            height: 150px;
+            width: 300px;
+            background-image: url(./img/download.jfif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-y: -20px;
+        }
+
+        #img2 {
+            height: 150px;
+            width: 300px;
+            background-image: url(./img/download\ \(4\).jfif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-y: -25px;
+        }
+
+        #img3 {
+            height: 150px;
+            width: 300px;
+            background-image: url(./img/download\ \(2\).jfif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-y: -15px;
+        }
+
+        #img4 {
+            height: 150px;
+            width: 300px;
+            background-image: url(./img/download\ \(3\).jfif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position-y: -15px;
+        }
+    }
+}
+
+.card:hover {
+    box-shadow: $tshadow ;
+    transition: ease 0.5s;
+}
+
+.card:not(:hover) {
+    box-shadow: $shadow;
+    transition: ease 0.5s;
+}
+.cart{
+    margin-left: 0.5%;
+    margin-top: 5%;
+    border: $border;
+    height: 135px;
+    width: auto;
+    border-radius: 10px;
+}
+.orders{
+    height: 150px;
+}
+#submit{
+    margin-top: 2%;
+    margin-left: 0.5%;
+    height: 40px;
+    width: 60px;
+    background-color: $glass-bg;
+    color: $mca;
+    border: $mcar;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.psubmit{
+    margin-left: 7%;
+    margin-top: -2%;
+}
+.pForm{
+    margin-left: 44.5%;
+}

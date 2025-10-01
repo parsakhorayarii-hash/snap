@@ -1,0 +1,22 @@
+ [
+    {
+        "name": "pizza",
+        "ingredients": "chesse, meat",
+        "price": "400,000 T"
+    },
+    {
+        "name": "chesse burger",
+        "ingredients": "burger, cheese" ,
+        "price": "350,000 T"
+    },
+    {
+        "name": "salad",
+        "ingredients": "letuce, toast",
+        "price": "290,000 T"
+    },
+    {
+        "name": "fries",
+        "ingredients": "potato, chesse",
+        "price": "100,000 T"
+    }
+]
